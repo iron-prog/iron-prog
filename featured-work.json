@@ -1,0 +1,31 @@
+{
+  "username": "iron-prog",
+  "recent_limit": 6,
+  "review_limit": 4,
+  "featured": [
+    {
+      "repo": "metabrainz/picard",
+      "number": 3710,
+      "label": "Picard #3710",
+      "focus": "Prevent loss of synchronized lyric text and save failures caused by duplicate timestamps"
+    },
+    {
+      "repo": "metabrainz/picard",
+      "number": 3719,
+      "label": "Picard #3719",
+      "focus": "Preserve WavPack audio and correction-file associations during rename and move"
+    },
+    {
+      "repo": "metabrainz/picard",
+      "number": 3702,
+      "label": "Picard #3702",
+      "focus": "Reduce false-positive plugin translation extraction warnings"
+    },
+    {
+      "repo": "hiero-hackers/analytics",
+      "number": 736,
+      "label": "Hiero Analytics #736",
+      "focus": "Resolve historical contributor roles from governance Git history"
+    }
+  ]
+}
