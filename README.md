@@ -16,10 +16,10 @@ I contribute to open-source software, with a focus on reliability, backend syste
 <!-- FEATURED:START -->
 | Contribution | Engineering focus | Status |
 | --- | --- | --- |
-| [Picard #3710](https://github.com/metabrainz/picard/pull/3710) | Prevent loss of synchronized lyric text and save failures caused by duplicate timestamps | [See PR](https://github.com/metabrainz/picard/pull/3710) |
-| [Picard #3719](https://github.com/metabrainz/picard/pull/3719) | Preserve WavPack audio and correction-file associations during rename and move | [See PR](https://github.com/metabrainz/picard/pull/3719) |
-| [Picard #3702](https://github.com/metabrainz/picard/pull/3702) | Reduce false-positive plugin translation extraction warnings | [See PR](https://github.com/metabrainz/picard/pull/3702) |
-| [Hiero Analytics #736](https://github.com/hiero-hackers/analytics/pull/736) | Resolve historical contributor roles from governance Git history | [See PR](https://github.com/hiero-hackers/analytics/pull/736) |
+| [Picard #3710](https://github.com/metabrainz/picard/pull/3710) | Prevent loss of synchronized lyric text and save failures caused by duplicate timestamps | Merged |
+| [Picard #3719](https://github.com/metabrainz/picard/pull/3719) | Preserve WavPack audio and correction-file associations during rename and move | Open |
+| [Picard #3702](https://github.com/metabrainz/picard/pull/3702) | Reduce false-positive plugin translation extraction warnings | Merged |
+| [Hiero Analytics #736](https://github.com/hiero-hackers/analytics/pull/736) | Resolve historical contributor roles from governance Git history | Merged |
 <!-- FEATURED:END -->
 
 ### Selected code reviews
@@ -42,13 +42,21 @@ The following lists are updated automatically from public GitHub activity.
 ### Recently merged pull requests
 
 <!-- MERGED:START -->
-[View my merged upstream pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Airon-prog+is%3Apublic+-user%3Airon-prog&type=pullrequests).
+- [PICARD-3633: Fix duplicate synchronized lyrics timestamp handling](https://github.com/metabrainz/picard/pull/3710) — metabrainz/picard #3710
+- [PICARD-3626: Reduce false-positive translation extraction warnings](https://github.com/metabrainz/picard/pull/3702) — metabrainz/picard #3702
+- [Resolve historical contributor roles from governance Git history](https://github.com/hiero-hackers/analytics/pull/736) — hiero-hackers/analytics #736
+- [PICARD-3500: implement picard-cli plugins translations commands](https://github.com/metabrainz/picard/pull/3659) — metabrainz/picard #3659
+- [feat: add PR responsiveness metrics](https://github.com/hiero-hackers/analytics/pull/745) — hiero-hackers/analytics #745
+- [fix: calculate section freshness from source data](https://github.com/hiero-hackers/analytics/pull/613) — hiero-hackers/analytics #613
 <!-- MERGED:END -->
 
 ### Recently updated pull requests I've reviewed
 
 <!-- REVIEWS:START -->
-[View my submitted reviews](https://github.com/search?q=is%3Apr+reviewed-by%3Airon-prog+is%3Apublic+-author%3Airon-prog&type=pullrequests).
+- [PICARD-3460: Improve session save/load performance and add progress dialog with cancellation](https://github.com/metabrainz/picard/pull/3715) — metabrainz/picard #3715
+- [chore: remove leftover PR-DRAFT-clpr.md from main](https://github.com/hiero-hackers/analytics/pull/747) — hiero-hackers/analytics #747
+- [PICARD-2536: Show the Delete shortcut for the Remove action](https://github.com/metabrainz/picard/pull/3711) — metabrainz/picard #3711
+- [PICARD-3091: Handle FIFO created by a concurrent instance on startup](https://github.com/metabrainz/picard/pull/3699) — metabrainz/picard #3699
 <!-- REVIEWS:END -->
 
 ## Currently exploring
